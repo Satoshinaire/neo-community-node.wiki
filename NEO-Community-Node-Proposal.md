@@ -1,3 +1,5 @@
+# [DRAFT]
+
 ## Purpose
 To run a Consensus Node for the NEO Network that is funded and run by the community, aiding in the decentralisation of such nodes and providing security for the network.
 
